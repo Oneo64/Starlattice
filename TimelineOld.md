@@ -6,7 +6,7 @@ The Seenian Empire is created.
 Ramalosedotan Peace Group is created.
 
 ## 1246
-Ramalosedotan Paece Group becomes Kagalarian Empire.
+Ramalosedotan Peace Group becomes Kagalarian Empire.
 
 ## 1530
 Mrokek is discovered.
