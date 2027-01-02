@@ -18,15 +18,15 @@
 	<tr> <td>Eye color</td> <td>Grey</td> </tr>
 </tbody></table>
 
-Azaliya is a vigilante.
+Azaliya is a Kagalarian vigilante fighter.
 
 ## Appearance
-Azaliya is a blonde-haired woman in her mid-twenties with fair skin and upturned grey eyes. She has a thin nose and a sharp chin. She is 5'6" tall.
+Azaliya is a blonde-haired woman in her mid-twenties. She has upturned grey eyes, sleek and expressive, thin eyebrows, and a sharp chin, giving her an elegant quality. She has a tall, slender, and curvaceous physique and stands at a height of 5'6".
 
-She usually wears a red blouse, black cargo pants, and black boots. She also wears a black leather baldric that holds a KAG Plasmatic Rifle 114 on her back, and another belt on her waist to secure the barrel to her back.
+Azaliya wears a red blouse tucked under black form-fitting pants, a black leather buckled belt, and a pair of black combat boots.
 
 ## Personality
-Azaliya is usually described as a kind and polite person to other people, especially those close to her. Sometimes she is very curious about things and would try or test something out even if it's not really a good idea. Azaliya is also a little stubborn once she decides on something.
+Being a good-hearted person, Azaliya shows kindness and respect to people, even to her enemies. She is an innately curious explorer of different things, even when the activity she's looking forward to isn't a good idea. Furthermore, she is stubborn as an ox and extremely hard to convince.
 
 ## Abilities
-Azaliya can speak Kagalarian as her native language. She also has some skills in hijacking and parkour.
+Azaliya's native language is Kagalarian. She is skilled in hijacking vehicles and is an excellent parkourist.
