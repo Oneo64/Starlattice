@@ -29,4 +29,4 @@ Azaliya wears a red blouse tucked under black form-fitting pants, a black leathe
 Being a good-hearted person, Azaliya shows kindness and respect to people, even to her enemies. She is an innately curious explorer of different things, even when the activity she's looking forward to isn't a good idea. Furthermore, she is stubborn as an ox and extremely hard to convince.
 
 ## Abilities
-Azaliya's native language is Kagalarian. She is skilled in hijacking vehicles and is an excellent parkourist.
+Azaliya's native language is Kagalarian. She is skilled in hijacking vehicles and is an excellent parkourist. Also, she is trained in Dagsar (Kagalarian martial arts).
